@@ -1,0 +1,5 @@
+payload:
+  # Uncaught foreign domains
+  - DOMAIN-SUFFIX,clash.md
+
+
