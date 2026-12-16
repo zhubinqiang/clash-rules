@@ -1,0 +1,12 @@
+
+payload:
+  # 局域网网段直连（注：标准 CIDR 写法网段末位为 0）
+  - IP-CIDR,192.168.31.0/24,no-resolve
+  - IP-CIDR,23.94.40.222,no-resolve
+  - IP-CIDR,113.20.3.33,no-resolve
+  # Tailscale 网段与域名直连
+  - IP-CIDR,100.64.0.0/10,no-resolve
+  - DOMAIN-SUFFIX,ts.net
+  # 以后想加任何自建服务域名，直接往下追加即可
+  #- DOMAIN,alist.yourdomain.com
+
